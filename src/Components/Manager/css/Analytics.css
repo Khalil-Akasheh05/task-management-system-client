@@ -1,0 +1,71 @@
+/* =========================
+   ANALYTICS SECTION
+========================= */
+.analytics {
+  margin-top: 28px;
+  margin-bottom: 24px;
+}
+
+/* Title */
+.analytics-header {
+  font-size: 25px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 18px;
+}
+
+
+/* Cards container */
+.analytics-container {
+  display: flex;
+  gap: 22px; /* MORE SPACE BETWEEN CARDS */
+}
+
+/* Individual card */
+.analytic-card {
+  width: 150px;   /* WIDER */
+  height: 90px;   /* TALLER */
+
+  background-color: #ffffff;
+  border: 1px solid #d6d6d6; /* SOFTER BORDER */
+  border-radius: 6px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Label text */
+.analytic-card p:first-child {
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+/* Number */
+.analytic-card p:last-child {
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* =========================
+   COLOR CODING (MATCH MOCKUP)
+========================= */
+.analytic-card:nth-child(1) p:last-child {
+  color: #0d6efd; /* Pending */
+}
+
+.analytic-card:nth-child(2) p:last-child {
+  color: #6f42c1; /* In Progress */
+}
+
+.analytic-card:nth-child(3) p:last-child {
+  color: #198754; /* Completed */
+}
+
+.analytic-card:nth-child(4) p:last-child {
+  color: #dc3545; /* Overdue */
+}

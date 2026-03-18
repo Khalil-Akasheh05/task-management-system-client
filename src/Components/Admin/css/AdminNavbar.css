@@ -1,0 +1,51 @@
+/* =========================
+   ADMIN NAVBAR
+========================= */
+.admin-navbar {
+  width: 100%;
+  height: 60px;
+
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Remove default UL styles */
+.admin-navbar ul {
+  list-style: none;          /* ❌ bullets */
+  margin: 0;
+  padding: 0 40px;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left title */
+.nav-title {
+  font-size: 21px;
+  font-weight: 500;
+  color: #222;
+}
+
+/* Right logout */
+.nav-logout {
+  font-size: 21px;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  margin-right: 30px;
+}
+
+.nav-logout:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,89 @@
+/* =========================
+   EMPLOYEE NAVBAR
+========================= */
+.employee-navbar {
+  width: 100%;
+  height: 60px;
+
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Remove default UL styles */
+.employee-navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 40px;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left title */
+.employee-navbar ul li:first-child a {
+  font-size: 21px;
+  font-weight: 500;
+  color: #222;
+  text-decoration: none;
+}
+
+/* =========================
+   RIGHT SIDE FIX
+========================= */
+
+/* Move Edit Profile to the right */
+.employee-navbar-right {
+  margin-left: auto;              /* ⬅ pushes it to the right */
+  margin-right: 30px;
+}
+
+/* Group bell + logout */
+.employee-navbar ul li:last-child {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-right: 30px;
+}
+
+/* =========================
+   Bell icon
+========================= */
+.employee-navbar i {
+  font-size: 25px;
+  color: #222;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.employee-navbar i:hover {
+  transform: scale(1.15);
+  color: #000;
+}
+
+/* =========================
+   Links (Edit Profile + Logout)
+========================= */
+.employee-navbar a {
+  font-size: 21px;
+  font-weight: 600;
+  color: #222;
+  text-decoration: none;
+}
+
+.employee-navbar a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,45 @@
+/* =========================
+   PAGE
+========================= */
+.admin-page {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  padding: 40px 0 80px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   HEADER (TITLE + BUTTON)
+========================= */
+.admin-header {
+  width: 900px;                 /* SAME AS TABLE WIDTH */
+  margin: 0 auto 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-header h2 {
+  font-size: 28px;
+  font-weight: 500;
+  color: #111;
+  margin: 0;
+  margin-bottom: 70px;
+}
+
+/* =========================
+   USERS CONTAINER
+========================= */
+.users-container {
+  width: 900px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+
+.add-user-btn{
+  margin-top: 120px;
+}

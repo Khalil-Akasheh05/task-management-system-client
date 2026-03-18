@@ -1,0 +1,74 @@
+/* =========================
+   FORM CONTAINER
+========================= */
+.add-task-container {
+  margin-top: 20px;
+}
+
+/* =========================
+   FORM
+========================= */
+.add-task-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 300px;              /* narrow inputs like mockup */
+}
+
+/* =========================
+   FORM GROUP
+========================= */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   LABELS
+========================= */
+.form-group label {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* =========================
+   INPUTS / SELECT / TEXTAREA
+========================= */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  height: 43px;
+  padding: 6px 10px;
+  font-size: 17px;
+
+  border: 1.5px solid #333;
+  border-radius: 4px;
+  outline: none;
+}
+
+/* Textarea sizing */
+.form-group textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* =========================
+   FOCUS STATE
+========================= */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+.add-task-container .btn {
+  margin-top: 10px;          /* SAME spacing as Add User */
+  padding: 10px 26px;        /* SAME padding */
+  font-size: 17px;
+}

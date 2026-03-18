@@ -1,0 +1,57 @@
+/* =========================
+   TABLE
+========================= */
+.users-table {
+  width: 100%;
+  background-color: #fff;
+
+  border: 1.5px solid #9aa0a6;
+  border-radius: 6px;
+
+  border-collapse: collapse;   /* ✅ FIX: makes lines full width */
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.users-section h4{
+    margin-bottom: 20px;
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+.users-table thead th {
+  padding: 14px 16px;
+  text-align: left;
+
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+
+  border-bottom: 1.5px solid #9aa0a6;  /* full width line */
+  background-color: #fff;
+}
+
+/* =========================
+   TABLE BODY
+========================= */
+.users-table tbody td {
+  padding: 18px 16px;
+  font-size: 17px;
+  color: #222;
+
+  border-bottom: 1px solid #bdbdbd;
+  vertical-align: middle;
+}
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================
+   ACTION COLUMN
+========================= */
+.users-table tbody td:last-child {
+  text-align: right;
+  width: 160px;
+}

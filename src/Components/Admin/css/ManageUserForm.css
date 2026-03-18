@@ -1,0 +1,53 @@
+/* =========================
+   FORM CONTAINER
+========================= */
+.manage-user-container {
+  margin-top: 20px;
+}
+
+/* =========================
+   FORM
+========================= */
+.manage-user-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 300px;               /* narrow inputs like mockup */
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Inputs & select */
+.form-group input,
+.form-group select {
+  height: 43px;
+  padding: 6px 10px;
+  font-size: 17px;
+
+  border: 1.5px solid #333;
+  border-radius: 4px;
+  outline: none;
+}
+
+.form-group select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.buttons-container{
+    display: flex;
+    gap: 30px;
+    margin-top: 15px;
+}

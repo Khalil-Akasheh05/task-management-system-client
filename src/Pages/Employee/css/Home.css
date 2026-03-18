@@ -1,0 +1,97 @@
+/* =========================
+   PAGE
+========================= */
+.employee-page {
+  min-height: 100vh;
+  background-color: #f4f6f8;
+  padding: 60px 70px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* =========================
+   HEADER (OUTSIDE TABLE)
+========================= */
+.employee-header {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 0 18px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.employee-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   PROGRESS + %
+========================= */
+.employee-progress {
+  display: grid;
+  grid-template-columns: auto max-content;
+  grid-template-rows: auto auto;
+  row-gap: 10px;
+  column-gap: 10px;
+  justify-content: flex-start;
+  margin-bottom: 26px;
+}
+
+/* "My Progress" label */
+.employee-progress p:first-child {
+  grid-column: 1 / -1;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin: 0;
+}
+
+/* Progress bar */
+.employee-progress progress {
+  width: 240px;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+  grid-column: 1;
+}
+
+/* progress background */
+progress::-webkit-progress-bar {
+  background-color: #e5e7eb;
+  border-radius: 20px;
+}
+
+/* progress value */
+progress::-webkit-progress-value {
+  background-color: #2ecc71;
+  border-radius: 20px;
+}
+
+progress::-moz-progress-bar {
+  background-color: #2ecc71;
+}
+
+/* Percentage */
+.employee-progress p:last-child {
+  grid-column: 2;
+  font-size: 16px;
+  font-weight: 700;
+  color: #555;
+  align-self: center;
+  margin-left: 8px;
+  position: relative;
+  top: -7px;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+.employee-header h5 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 5px 0;
+}

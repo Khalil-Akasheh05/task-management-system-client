@@ -1,0 +1,58 @@
+/* =========================
+   TASKS BREAKDOWN
+========================= */
+.tasks-breakdown {
+  margin-top: 50px;
+}
+
+/* Section title */
+.tasks-breakdown h3 {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   TABLE CARD
+========================= */
+.tasks-breakdown table {
+  width: 720px; /* slightly wider */
+  border-collapse: collapse;
+
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+
+  /* STRONGER SHADOW */
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.14);
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+.tasks-breakdown thead th {
+  padding: 18px 22px;
+  text-align: left;
+
+  font-size: 16px;     /* ✅ bigger */
+  font-weight: 600;   /* ✅ stronger */
+  color: #111;
+
+  border-bottom: 2px solid #9aa0a6;
+}
+
+/* =========================
+   TABLE BODY
+========================= */
+.tasks-breakdown tbody td {
+  padding: 18px 22px;
+  font-size: 16px;     /* ✅ bigger */
+  font-weight: 500;   /* ✅ stronger */
+  color: #222;
+
+  border-bottom: 1px solid #d6d6d6;
+}
+
+.tasks-breakdown tbody tr:last-child td {
+  border-bottom: none;
+}

@@ -1,0 +1,58 @@
+/* =========================
+   FORM CONTAINER
+========================= */
+.edit-profile-container {
+  margin-top: 20px;
+}
+
+/* =========================
+   FORM
+========================= */
+.edit-profile-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 300px;               /* narrow inputs like mockup */
+}
+
+/* =========================
+   FORM GROUP
+========================= */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Inputs */
+.form-group input {
+  height: 43px;
+  padding: 6px 10px;
+  font-size: 17px;
+
+  border: 1.5px solid #333;
+  border-radius: 4px;
+  outline: none;
+}
+
+/* Disabled role input */
+.form-group input:disabled {
+  background-color: #f1f3f5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.buttons-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 15px;
+}

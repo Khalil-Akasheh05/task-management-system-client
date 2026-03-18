@@ -1,0 +1,141 @@
+/* =========================
+   TABLE CARD
+========================= */
+.tasks-list {
+  width: 92%;
+  max-width: 1200px;
+  margin: 14px 0 0;
+
+  background-color: #fff;
+  border: 1.5px solid #9aa0a6;
+  border-radius: 12px;
+
+  border-collapse: collapse;
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+.tasks-list thead th {
+  padding: 14px 16px;
+  text-align: left;
+
+  font-size: 19px;
+  font-weight: 600;
+  color: #111;
+
+  border-bottom: 1.5px solid #9aa0a6;
+  background-color: #fff;
+}
+
+/* =========================
+   TABLE BODY
+========================= */
+.tasks-list tbody td {
+  padding: 18px 16px;
+  font-size: 19px;
+  color: #222;
+
+  border-bottom: 1px solid #bdbdbd;
+  vertical-align: middle;
+}
+
+.tasks-list tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================
+   SELECT
+========================= */
+.tasks-list select {
+  padding: 8px 14px;
+  font-size: 15px;
+
+  border-radius: 8px;
+  border: 1.5px solid #9aa0a6;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.tasks-list button {
+  padding: 6px 12px;
+  font-size: 15px;
+
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* =========================
+   STATUS + FEEDBACK COLUMNS
+========================= */
+
+/* Status column */
+.tasks-list th:nth-child(4),
+.tasks-list td:nth-child(4) {
+  width: 220px;
+  text-align: center;
+}
+
+/* Feedback column */
+.tasks-list th:nth-child(5),
+.tasks-list td:nth-child(5) {
+  width: 220px;
+  text-align: center;
+}
+
+/* Center select */
+.tasks-list td:nth-child(4) select {
+  margin: 0 auto;
+  display: inline-block;
+}
+
+/* Center button */
+.tasks-list td:nth-child(6) button {
+  margin: 0 auto;
+  display: inline-block;
+}
+
+/* =========================
+   PRIORITY COLUMN (FIXED PROPERLY)
+========================= */
+.tasks-list th:nth-child(2),
+.tasks-list td:nth-child(2) {
+  padding-left: 24px;
+  padding-right: 24px;
+  min-width: 120px;
+}
+
+
+/* Feedback column */
+.tasks-list th:nth-child(1),
+.tasks-list td:nth-child(1) {
+  width: 220px;
+  text-align: center;
+}
+
+/* Feedback column */
+.tasks-list th:nth-child(2),
+.tasks-list td:nth-child(2) {
+  width: 220px;
+  text-align: center;
+}
+
+/* Feedback column */
+.tasks-list th:nth-child(3),
+.tasks-list td:nth-child(3) {
+  width: 220px;
+  text-align: center;
+}
+
+/* Feedback column */
+.tasks-list th:nth-child(4),
+.tasks-list td:nth-child(4) {
+  width: 220px;
+  text-align: center;
+} 

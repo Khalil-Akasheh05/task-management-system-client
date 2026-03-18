@@ -1,0 +1,92 @@
+/* =========================
+   PAGE CONTAINER
+========================= */
+.home {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+
+  padding: 40px 60px; /* MORE AIR */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   WELCOME TITLE
+========================= */
+.home h1 {
+  font-size: 28px;
+  font-weight: 500;
+  color: #111;
+
+  margin-bottom: 44px; /* MORE SPACE */
+}
+
+/* =========================
+   ANALYTICS SECTION
+========================= */
+.home .analytics {
+  margin-bottom: 28px; /* SPACE BELOW ANALYTICS */
+}
+
+/* =========================
+   OVERALL COMPLETION
+========================= */
+.manager-progress {
+  margin-bottom: 30px; /* CLEAR SEPARATION */
+}
+
+.manager-progress p:first-child {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* progress bar + percentage */
+.manager-progress .progress-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* progress bar */
+.manager-progress progress {
+  width: 30%;          /* MATCH MOCKUP */
+  height: 10px;
+
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* background */
+.manager-progress progress::-webkit-progress-bar {
+  background-color: #e5e7eb;
+  border-radius: 10px;
+}
+
+/* value */
+.manager-progress progress::-webkit-progress-value {
+  background-color: #22c55e;
+  border-radius: 10px;
+}
+
+.manager-progress progress::-moz-progress-bar {
+  background-color: #22c55e;
+  border-radius: 10px;
+}
+
+/* percentage */
+.manager-progress .progress-percent {
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* =========================
+   FILTER + BUTTONS AREA
+========================= */
+/* this is controlled inside TasksList,
+   but we add space ABOVE it */
+.home .tasks-wrapper {
+  margin-top: 32px; /* BIG GAP LIKE MOCKUP */
+}

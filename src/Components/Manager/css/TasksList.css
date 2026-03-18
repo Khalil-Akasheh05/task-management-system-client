@@ -1,0 +1,133 @@
+/* =========================
+   PAGE SECTION WRAPPER
+========================= */
+.tasks-wrapper {
+  width: 92%;
+  max-width: 1200px;
+  margin-top: 20px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   ACTIONS BAR (OUTSIDE TABLE)
+========================= */
+.actions-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 18px; /* slightly more breathing space */
+}
+
+/* =========================
+   FILTER
+========================= */
+.filter-container {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* a bit more space between label & select */
+}
+
+.filter-container label {
+  font-size: 18px; /* slightly larger label */
+  font-weight: 500;
+  color: #111;
+}
+
+.filter-container select {
+  padding: 10px 18px; /* BIGGER FILTER */
+  font-size: 15px;
+
+  min-width: 160px;   /* gives it presence like mockup */
+  border-radius: 8px;
+  border: 1.5px solid #9aa0a6;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+/* =========================
+   BUTTONS (RIGHT SIDE)
+========================= */
+.buttons-container {
+  display: flex;
+  gap: 20px; /* MORE SPACE between Add Task & Generate Report */
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+.tasks-wrapper h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111;
+
+  margin-bottom: 14px;
+}
+
+/* =========================
+   TABLE CARD (ONLY TABLE)
+========================= */
+.tasks-list {
+  width: 100%;
+  border-collapse: collapse;
+
+  background-color: #ffffff;
+  border: 1.5px solid #9aa0a6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+.tasks-list thead th {
+  padding: 14px 16px;
+  text-align: left;
+
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+
+  border-bottom: 1.5px solid #9aa0a6;
+}
+
+/* =========================
+   TABLE BODY
+========================= */
+.tasks-list tbody td {
+  padding: 16px;
+  font-size: 15px;
+  color: #222;
+
+  border-bottom: 1px solid #cfcfcf;
+  vertical-align: middle;
+}
+
+.tasks-list tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================
+   STATUS COLUMN
+========================= */
+.tasks-list td:nth-child(4) {
+  font-weight: 600;
+}
+
+/* =========================
+   ACTION BUTTON COLUMNS
+========================= */
+.tasks-list td:nth-last-child(1),
+.tasks-list td:nth-last-child(2) {
+  width: 150px;
+  text-align: center;
+}
+
+/* =========================
+   BOOTSTRAP BUTTON TUNING
+========================= */
+.tasks-wrapper .btn {
+  padding: 10px 22px; /* slightly larger buttons */
+  border-radius: 6px;
+}
