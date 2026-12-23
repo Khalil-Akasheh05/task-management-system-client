@@ -1,16 +1,50 @@
-# React + Vite
+# Task Management System - Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend of a task management app for teams. Managers create and assign tasks, employees work on them, and admins manage the users.
 
-Currently, two official plugins are available:
+The backend is in a separate repo: [task-management-system-server](https://github.com/Khalil-Akasheh05/task-management-system-server).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Roles
 
-## React Compiler
+- **Admin**: adds, edits and deletes users.
+- **Manager**: creates, assigns, edits and deletes tasks, gives feedback, and sees progress and reports.
+- **Employee**: sees their assigned tasks, updates the status, reads feedback, and edits their profile.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Managers and employees also get notifications when a task is assigned or completed.
 
-## Expanding the ESLint configuration
+## AI assistant
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Managers have an **Ask AI** button on their pages. It opens a chat sidebar where they can ask about their own tasks, for example "Which tasks are overdue?".
+
+The question goes to the backend, which uses the Claude API and gives it the manager's tasks when it needs them. The assistant only reads data, and each question is separate, so it does not remember earlier messages. The [backend README](https://github.com/Khalil-Akasheh05/task-management-system-server#the-ai-assistant) explains how it works.
+
+## Technologies
+
+- React 19 and React Router
+- Vite
+- Bootstrap and React Bootstrap
+- Axios
+
+## Setup
+
+You need Node.js 20.19 or newer.
+
+1. Set up and start the [backend](https://github.com/Khalil-Akasheh05/task-management-system-server#setup) on port 5000.
+
+2. Clone this repo and install the packages:
+
+   ```
+   git clone https://github.com/Khalil-Akasheh05/task-management-system-client.git
+   cd task-management-system-client
+   npm install
+   ```
+
+3. Start the app:
+
+   ```
+   npm run dev
+   ```
+
+4. Open http://localhost:5173 and log in with a user from your database.
+
+The backend address is set in `src/api/axios.js`. Change it there if your backend runs somewhere else.
