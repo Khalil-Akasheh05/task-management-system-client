@@ -21,6 +21,7 @@ import AddTask from "./Pages/Manager/AddTask";
 import ManageTask from "./Pages/Manager/ManageTask";
 import Report from "./Pages/Manager/Report";
 import ManagerNavbar from "./Components/Manager/Navbar";
+import AssistantSidebar from "./Components/Manager/AssistantSidebar";
 
 import ProtectedRoute from "./ProtectedRoute";
 
@@ -59,6 +60,7 @@ function Layout({ children }) {
       <>
         <ManagerNavbar />
         {children}
+        <AssistantSidebar />
       </>
     );
   }
